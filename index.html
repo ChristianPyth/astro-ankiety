@@ -192,7 +192,7 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
           <div class="svc-head"><span class="glyph" aria-hidden="true">☉&#xFE0E;</span><h3><span class="pl">Horoskop urodzeniowy (natalny)</span><span class="en">Birth chart (nativity)</span></h3></div>
           <p><span class="pl">Zdrowie, pieniądze, praca, związek, dzieci, rodzice, przeprowadzki — co jest Ci dane i kiedy co przyjdzie, z datami na lata.</span><span class="en">Health, money, work, relationships, children, parents, moves — what is given to you and when things will come, dated over the years.</span></p>
           <ul class="ex"><li class="pl">„Kiedy się ustatkuję?”</li><li class="pl">„Które lata będą najtrudniejsze?”</li><li class="en">“When will I settle down?”</li><li class="en">“Which years will be hardest?”</li></ul>
-          <p class="data"><b class="pl">Potrzebne:</b><b class="en">You need:</b> <span class="pl">data, godzina co do minuty (najlepiej z aktu urodzenia) i miejsce urodzenia; miejsce zamieszkania.</span><span class="en">birth date, time to the minute (ideally from the birth certificate) and place; where you live now.</span></p>
+          <p class="data"><b class="pl">Potrzebne:</b><b class="en">You need:</b> <span class="pl">data, godzina co do minuty zapisana w dokumencie (akt urodzenia, książeczka zdrowia, karta ze szpitala) i miejsce urodzenia; miejsce zamieszkania.</span><span class="en">birth date, time to the minute as written in a document (birth certificate, child health booklet, hospital record) and place; where you live now.</span></p>
           <button type="button" class="fill" data-form="natal"><span class="pl">Wypełnij ankietę</span><span class="en">Fill in the form</span></button>
         </article>
       </div>
@@ -203,10 +203,9 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
       <div class="arrow" aria-hidden="true"></div>
       <div class="services">
         <article class="svc">
-          <div class="svc-head"><span class="glyph" aria-hidden="true">♄&#xFE0E;</span><h3><span class="pl">Ustalenie godziny urodzenia</span><span class="en">Finding your birth time</span></h3></div>
-          <p><span class="pl">Godzinę odtwarza się z dat ważnych zdarzeń Twojego życia. Potem można zrobić pełny horoskop urodzeniowy.</span><span class="en">The time is reconstructed from the dates of major events in your life. A full birth chart can follow.</span></p>
-          <p class="data"><b class="pl">Potrzebne:</b><b class="en">You need:</b> <span class="pl">data i miejsce urodzenia oraz 8–15 zdarzeń z datami.</span><span class="en">birth date and place, and 8–15 dated life events.</span></p>
-          <button type="button" class="fill" data-form="rect"><span class="pl">Wypełnij ankietę</span><span class="en">Fill in the form</span></button>
+          <div class="svc-head"><span class="glyph" aria-hidden="true">♄&#xFE0E;</span><h3><span class="pl">Najpierw znajdź zapisaną godzinę</span><span class="en">Find the recorded time first</span></h3></div>
+          <p><span class="pl">Horoskop urodzeniowy robię tylko z godziną zapisaną w dokumencie. Zwykle jest w odpisie zupełnym aktu urodzenia (urząd stanu cywilnego), w książeczce zdrowia dziecka albo w karcie ze szpitala. Godziny z pamięci ani „około” nie przyjmuję i nie ustalam jej w inny sposób.</span><span class="en">I only do a birth chart from a time written in a document. It is usually in the full birth certificate, the child health booklet or the hospital record. I don't take a remembered or rough time, and I don't work it out in any other way.</span></p>
+          <p class="see"><span class="pl">Bez godziny urodzenia możesz zadać jedno konkretne pytanie → pytanie horarne na górze strony.</span><span class="en">Without a birth time you can still ask one specific question → horary question at the top of the page.</span></p>
         </article>
       </div>
     </section>
@@ -258,7 +257,7 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
         <article class="svc">
           <div class="svc-head"><span class="glyph" aria-hidden="true">☉&#xFE0E;☽&#xFE0E;</span><h3><span class="pl">Porównanie dwóch horoskopów</span><span class="en">Comparing two charts</span></h3></div>
           <p><span class="pl">Jak pasujecie na dłuższą metę: gdzie się wspieracie, o co się kłócicie, jak układają się wspólne lata. Para, wspólnicy, rodzic i dziecko.</span><span class="en">How you fit in the long run: where you support each other, what you fight about, how your years together unfold. Couples, business partners, parent and child.</span></p>
-          <p class="data"><b class="pl">Potrzebne:</b><b class="en">You need:</b> <span class="pl">dane urodzenia obu osób (najlepiej z godzinami) i zgoda drugiej osoby.</span><span class="en">both people's birth data (ideally with times) and the other person's consent.</span></p>
+          <p class="data"><b class="pl">Potrzebne:</b><b class="en">You need:</b> <span class="pl">dane urodzenia obu osób, z godzinami zapisanymi w dokumentach, i zgoda drugiej osoby.</span><span class="en">both people's birth data, with times written in documents, and the other person's consent.</span></p>
           <button type="button" class="fill" data-form="pair"><span class="pl">Wypełnij ankietę</span><span class="en">Fill in the form</span></button>
           <p class="see"><span class="pl">Jedno konkretne pytanie o tę osobę („czy wróci?”, „czy się zgodzi?”) → pytanie horarne na górze strony.</span><span class="en">One specific question about this person (“will he come back?”, “will she agree?”) → horary question at the top of the page.</span></p>
         </article>
@@ -348,7 +347,8 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
   'use strict';
   // ---------- form definitions ----------
   var T = function (pl, en) { return { pl: pl, en: en }; };
-  var SRC = [T('odpis zupełny aktu urodzenia (USC)', 'full birth certificate'), T('książeczka zdrowia dziecka / karta ze szpitala', 'child health booklet / hospital record'), T('z pamięci rodziców', "parents' memory"), T('nie wiem', "don't know")];
+  var SRC = [T('odpis zupełny aktu urodzenia (USC)', 'full birth certificate'), T('książeczka zdrowia dziecka / karta ze szpitala', 'child health booklet / hospital record'), T('z pamięci albo nie wiem (wtedy horoskopu nie zrobię)', "from memory or don't know (then I can't do the chart)")];
+  var SRC_FB = [T('odpis zupełny aktu urodzenia (USC)', 'full birth certificate'), T('książeczka zdrowia dziecka / karta ze szpitala', 'child health booklet / hospital record'), T('z pamięci rodziców', "parents' memory"), T('nie wiem', "don't know")];
   var SEX = [T('kobieta', 'female'), T('mężczyzna', 'male')];
   var YESNO = [T('tak', 'yes'), T('nie', 'no')];
   var TOPICS = [T('praca, kariera', 'work, career'), T('pieniądze, majątek', 'money, property'), T('związek, małżeństwo', 'relationship, marriage'), T('dzieci', 'children'), T('dom, przeprowadzki', 'home, moves'), T('zdrowie', 'health'), T('rodzice, rodzina', 'parents, family'), T('wyjazdy, emigracja', 'travel, emigration'), T('nauka, studia', 'education'), T('sprawy urzędowe i sądowe', 'official and legal matters')];
@@ -381,21 +381,6 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
         f('events', 'imp', 'textarea', T('5–10 zdarzeń z datami — po godzinie urodzenia to najcenniejsza część', '5–10 dated events — after the birth time, the most valuable part'), { help: EVENTS_HELP, ph: EVENTS_PH })
       ]}
     ]},
-    rect: { title: T('Ustalenie godziny urodzenia', 'Finding your birth time'), intro: T('Godzinę ustalam z dat zdarzeń Twojego życia. Bez kilku zdarzeń z dokładnym dniem ustalenie godziny nie jest możliwe.', 'I find the time from the dates of events in your life. Without several events dated to the day it cannot be done.'), sections: [
-      { title: T('Dane urodzenia', 'Birth data'), fields: [
-        f('date', 'req', 'date', T('Data urodzenia', 'Date of birth')),
-        f('place', 'req', 'text', T('Miejsce urodzenia (miejscowość szpitala)', 'Place of birth (town of the hospital)')),
-        f('sex', 'req', 'radio', T('Płeć', 'Sex'), { options: SEX }),
-        f('known', 'req', 'text', T('Co wiadomo o godzinie? Przedział i od kogo', 'What is known about the time? A range and from whom'), { ph: T('np. między 6 a 9 rano — mama; albo: nic', 'e.g. between 6 and 9 am — mother; or: nothing') }),
-        f('res', 'imp', 'text', T('Gdzie mieszkasz obecnie (sama miejscowość)', 'Where you live now (town only)'))
-      ]},
-      { title: T('Zdarzenia z datami', 'Dated events'), fields: [
-        f('events', 'req', 'textarea', T('Co najmniej 8 zdarzeń, najlepiej 12–15; 3–4 z dokładnym dniem', 'At least 8 events, ideally 12–15; 3–4 dated to the day'), { help: EVENTS_HELP, ph: EVENTS_PH, rows: 10 })
-      ]},
-      { title: T('Wygląd', 'Appearance'), fields: [
-        f('look', 'opt', 'textarea', T('Wygląd w wieku 20–30 lat: wzrost, budowa ciała, kolor włosów, karnacja, cechy charakterystyczne', 'Appearance at age 20–30: height, build, hair colour, complexion, distinctive features'), { help: T('Tradycyjnie pomaga zawęzić znak wschodzący.', 'Traditionally it helps narrow down the rising sign.') })
-      ]}
-    ]},
     sr: { title: T('Prognoza na rok', 'The year ahead'), sections: [
       { title: T('Czy był już horoskop urodzeniowy?', 'Have I done your birth chart before?'), fields: [
         f('prev', 'req', 'radio', T('Czy robiłem już Twój horoskop urodzeniowy?', 'Have I already done your birth chart?'), { options: YESNO, help: T('Jeśli tak, możesz pominąć dane urodzenia poniżej.', 'If yes, you can skip the birth data below.') }),
@@ -413,7 +398,7 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
         f('recent', 'opt', 'textarea', T('Co ważnego wydarzyło się w ostatnich 12 miesiącach (z miesiącem)', 'What important happened in the last 12 months (with the month)'), { ph: T('np. zmiana pracy — marzec', 'e.g. job change — March') })
       ]}
     ]},
-    pair: { title: T('Porównanie dwóch horoskopów', 'Comparing two charts'), intro: T('Bez godzin porównanie pokaże charaktery i ich zgodność, ale nie pokaże dat. Historii Waszej relacji nie potrzebuję — horoskopy pokazują ją same.', 'Without birth times the comparison shows characters and compatibility but no dates. I don\'t need the history of your relationship — the charts show it.'), sections: [
+    pair: { title: T('Porównanie dwóch horoskopów', 'Comparing two charts'), intro: T('Obie godziny muszą być zapisane w dokumencie. Jeśli choć jedna jest z pamięci albo nieznana, porównania nie robię. Historii Waszej relacji nie potrzebuję — horoskopy pokazują ją same.', 'Both birth times must be written in a document. If either one is from memory or unknown, I don\'t do the comparison. I don\'t need the history of your relationship — the charts show it.'), sections: [
       { title: T('Relacja', 'Relationship'), fields: [
         f('rel', 'req', 'radio', T('Kim jest dla Ciebie ta osoba?', 'Who is this person to you?'), { options: [T('partner/partnerka', 'partner'), T('ktoś, z kim może coś być', 'someone it may become something with'), T('małżonek', 'spouse'), T('wspólnik', 'business partner'), T('dziecko', 'child'), T('rodzic', 'parent'), T('przyjaciel', 'friend'), T('inna', 'other')] }),
         f('consent', 'req', 'radio', T('Czy ta osoba wie o zamówieniu i się zgadza?', 'Does this person know about it and agree?'), { options: YESNO })
@@ -421,15 +406,15 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
       { title: T('Twoje dane', 'Your data'), fields: [
         f('a_date', 'req', 'date', T('Data urodzenia', 'Date of birth')),
         f('a_place', 'req', 'text', T('Miejsce urodzenia', 'Place of birth')),
-        f('a_time', 'imp', 'time', T('Godzina urodzenia, co do minuty', 'Time of birth, to the minute')),
-        f('a_src', 'imp', 'radio', T('Skąd jest godzina?', 'Where is the time from?'), { options: SRC }),
+        f('a_time', 'req', 'time', T('Godzina urodzenia, co do minuty', 'Time of birth, to the minute')),
+        f('a_src', 'req', 'radio', T('Skąd jest godzina?', 'Where is the time from?'), { options: SRC }),
         f('a_sex', 'req', 'radio', T('Płeć', 'Sex'), { options: SEX })
       ]},
       { title: T('Dane drugiej osoby', "The other person's data"), fields: [
         f('b_date', 'req', 'date', T('Data urodzenia', 'Date of birth')),
         f('b_place', 'req', 'text', T('Miejsce urodzenia', 'Place of birth')),
-        f('b_time', 'imp', 'time', T('Godzina urodzenia, co do minuty', 'Time of birth, to the minute')),
-        f('b_src', 'imp', 'radio', T('Skąd jest godzina?', 'Where is the time from?'), { options: SRC }),
+        f('b_time', 'req', 'time', T('Godzina urodzenia, co do minuty', 'Time of birth, to the minute')),
+        f('b_src', 'req', 'radio', T('Skąd jest godzina?', 'Where is the time from?'), { options: SRC }),
         f('b_sex', 'req', 'radio', T('Płeć', 'Sex'), { options: SEX })
       ]},
       { title: T('Pytanie', 'Question'), fields: [
@@ -507,7 +492,7 @@ legend { font-family: var(--display); font-size: 21px; font-weight: 700; padding
         f('reading', 'imp', 'text', T('Kiedy dostałeś/aś odczyt i jaki', 'When you got the reading and which kind'), { ph: T('np. listopad 2026, horoskop urodzeniowy', 'e.g. November 2026, birth chart') })
       ]},
       { title: T('Godzina urodzenia', 'Time of birth'), fields: [
-        f('src', 'req', 'radio', T('Skąd jest godzina, którą podałeś/aś?', 'Where is the time you gave from?'), { options: SRC }),
+        f('src', 'req', 'radio', T('Skąd jest godzina, którą podałeś/aś?', 'Where is the time you gave from?'), { options: SRC_FB }),
         f('prec', 'imp', 'radio', T('Jak dokładna jest ta godzina?', 'How exact is that time?'), { options: [T('co do minuty, z dokumentu', 'to the minute, from a document'), T('zaokrąglona do 5–15 minut', 'rounded to 5–15 minutes'), T('pełna lub pół godziny', 'on the hour or half hour'), T('nie wiem', "don't know")] })
       ]},
       { title: T('Rodzina', 'Family'), intro: T('Licz rodzeństwo z obojga rodziców; przyrodnie i zmarłe opisz w ostatnim polu.', 'Count siblings with both parents; describe half-siblings and those who died in the last field.'), fields: [
